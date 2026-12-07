@@ -21,7 +21,7 @@
 |     19     |       135 (+75)        |         2         |   Colavini, Daniel   |  Santa Fe, Santa Fe   |          Provincial Club           |        75 (T03) + 60 (T01)        |
 |     20     |        125 (=)         |         1         |   Velazquez, Irupe   |       Santa Fe        |              AteMeLi               |             125 (T01)             |
 |     21     |         75 (=)         |         1         |    Banfi, Franco     |        Parana         |              Aspatem               |             75 (T02)              |
-|            |         75 (=)         |         1         |    Bracco, Victor    |                       |                                    |             75 (T02)              |
+|            |         75 (=)         |         1         |    Bracco, Victor    |                       |       Tiro Federal (Paraná)        |             75 (T02)              |
 |            |        75 (+75)        |         1         |    Budino, Mijail    |  Santa Fe, Santa Fe   |          Provincial Club           |             75 (T03)              |
 |            |         75 (=)         |         1         |   Ranzani, Esteban   |  San Justo, Santa Fe  |            Tiro Federal            |             75 (T01)              |
 |            |        75 (+75)        |         1         |  Trevignani, Lucas   |  Santa Fe, Santa Fe   |          Provincial Club           |             75 (T03)              |

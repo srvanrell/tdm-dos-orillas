@@ -50,7 +50,7 @@
 |   tercera   |    1409 (+18)    |          Paya, Lazaro          |           Santa Fe, Santa Fe            |     Provincial Club (Santa Fe)      |
 |   tercera   |    1403 (-60)    |         Perren, Miguel         |           San Jeronimo Norte            |            Libertad SJN             |
 |             |                  |                                |                                         |                                     |
-|   cuarta    |    1396 (-9)     |         Bracco, Victor         |                                         |                                     |
+|   cuarta    |    1396 (-9)     |         Bracco, Victor         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |     1393 (=)     |         Benicio, Oscar         |                 Parana                  |               Aspatem               |
 |   cuarta    |     1392 (=)     |         Grippo, Daniel         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |    1390 (+51)    |         Liria, Conrado         |          Santo Tome, Santa Fe           | Defensores de Belgrano (Santo Tomé) |

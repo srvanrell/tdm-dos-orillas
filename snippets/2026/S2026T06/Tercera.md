@@ -19,7 +19,7 @@
 |     17     |       210 (+40)        |         6         |     Diez, Gabriel     |  Parana, Entre Rios   |        Tiro Federal (Paraná)        | 40 (T06) + 40 (T05) + 40 (T04) + 40 (T01) + 25 (T03) + 25 (T02) |
 |     18     |        195 (=)         |         3         |     Paya, Lazaro      |  Santa Fe, Santa Fe   |     Provincial Club (Santa Fe)      |                 125 (T05) + 40 (T03) + 30 (T01)                 |
 |     19     |       170 (+65)        |         3         |   Albrecht, Ignacio   |  San Jeronimo Norte   |            Libertad SJN             |                 65 (T06) + 65 (T04) + 40 (T01)                  |
-|     20     |        160 (=)         |         4         |    Bracco, Victor     |                       |                                     |            40 (T04) + 40 (T03) + 40 (T02) + 40 (T01)            |
+|     20     |        160 (=)         |         4         |    Bracco, Victor     |                       |        Tiro Federal (Paraná)        |            40 (T04) + 40 (T03) + 40 (T02) + 40 (T01)            |
 |     21     |        145 (=)         |         3         |   Taffarel, Claudio   |  Parana, Entre Rios   | Independiente Bochas Club (Paraná)  |                 65 (T05) + 40 (T02) + 40 (T01)                  |
 |     22     |       140 (+40)        |         4         |   Zelayeta, Carlos    |                       |                                     |            40 (T06) + 40 (T04) + 30 (T03) + 30 (T01)            |
 |     23     |       125 (+125)       |         1         | Bernhardt, Alejandro  |                       |                                     |                            125 (T06)                            |

@@ -59,7 +59,7 @@
 |   tercera   |    1428 (+37)    |         Gomez, Gabriel         |                 Parana                  |            Tiro Federal             |
 |   tercera   |     1416 (=)     |        Canhoto, Carlos         |                Santa Fe                 |               AteMeLi               |
 |   tercera   |     1408 (=)     |        Hanrri, Facundo         |                 Parana                  |               Aspatem               |
-|   tercera   |    1405 (-68)    |         Bracco, Victor         |                                         |                                     |
+|   tercera   |    1405 (-68)    |         Bracco, Victor         |                                         |        Tiro Federal (Paraná)        |
 |   tercera   |     1401 (=)     |        Lerman, Ricarlo         |                                         |                                     |
 |             |                  |                                |                                         |                                     |
 |   cuarta    |     1393 (=)     |         Benicio, Oscar         |                 Parana                  |               Aspatem               |

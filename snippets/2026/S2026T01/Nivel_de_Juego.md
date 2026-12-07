@@ -50,7 +50,7 @@
 |   tercera   |    1506 (+65)    | Samaniego, Francisco |           Parana, Entre Rios            |        Tiro Federal (Paraná)        |
 |   tercera   |     1477 (=)     |    Barrios, Julio    |                                         |                                     |
 |   tercera   |     1475 (=)     | Faggionatto, Walter  |                                         |                                     |
-|   tercera   |    1473 (-17)    |    Bracco, Victor    |                                         |                                     |
+|   tercera   |    1473 (-17)    |    Bracco, Victor    |                                         |        Tiro Federal (Paraná)        |
 |   tercera   |     1473 (=)     |  Pettinatti, Cesar   |                                         |                                     |
 |   tercera   |    1463 (+69)    |    Perren, Miguel    |           San Jeronimo Norte            |            Libertad SJN             |
 |   tercera   |    1455 (-29)    |   Colavini, Daniel   |           Santa Fe, Santa Fe            |           Provincial Club           |

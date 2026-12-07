@@ -299,7 +299,7 @@
 |       1496       |        Sancada, Maximo         |                                         |                                     |
 |       1493       |          Tourn, Bruno          |                                         |                                     |
 |       1491       |        Grippo, Agustin         |                                         |                                     |
-|       1490       |         Bracco, Victor         |                                         |                                     |
+|       1490       |         Bracco, Victor         |                                         |        Tiro Federal (Paraná)        |
 |       1488       |       Salinas, Benjamin        |                                         |                                     |
 |       1484       |        Colavini, Daniel        |           Santa Fe, Santa Fe            |           Provincial Club           |
 |       1484       |      Trevignani, Alfonso       |                Santa Fe                 |               AteMeLi               |
@@ -414,12 +414,15 @@
 |       1296       |       Alignani, Tiziano        |                                         |                                     |
 |       1293       |         Fenes, Martin          |                                         |                                     |
 |       1286       |         Acuna, Daiana          |                Santa Fe                 |               AteMeLi               |
+|       1285       |        Sanchez, Isidro         |                                         |                                     |
 |       1284       |        Andolfo, Genaro         |           Parana, Entre Rios            |        Tiro Federal (Paraná)        |
 |       1283       |          Hepp, Gernan          |           Parana, Entre Rios            |        Tiro Federal (Paraná)        |
 |       1281       |       Allegrini, Alonso        |                                         |                                     |
 |       1280       |         Lell, Claudia          |                 Parana                  |            Tiro Federal             |
 |       1274       |         Elmer, Eliana          |                                         |                                     |
 |       1274       |         Valcar, Daniel         |                                         |                                     |
+|       1270       |        Corazza, Daniel         |                                         |                                     |
+|       1270       |       Romagnoli, Javier        |                                         |                                     |
 |       1264       |       Calabrese, Alfredo       |                                         |                                     |
 |       1261       |         Diez, Gabriel          |           Parana, Entre Rios            |        Tiro Federal (Paraná)        |
 |       1260       |       Allignani, Tiziano       |                                         |                                     |
@@ -450,6 +453,7 @@
 |       1210       |        Rodriguez, Dora         |                                         |                                     |
 |       1208       |          Gaete, Tiago          |                                         |                                     |
 |       1207       |       Velazquez, Noelia        |                                         |                                     |
+|       1204       |        Herrera, Julian         |                                         |                                     |
 |       1203       |       Avellaneda, Nahuel       |                Santa Fe                 |               AteMeLi               |
 |       1201       |        Salzman, Bastian        |           San Jeronimo Norte            |            Libertad SJN             |
 |       1197       |        Sinistro, Matias        |                                         |                                     |
@@ -461,13 +465,14 @@
 |       1184       |     Catelli, Juan Ignacio      |                Santa Fe                 |               AteMeLi               |
 |       1184       |          Monzon, Mari          |                                         |                                     |
 |       1180       |         Yenerich, Juan         |                                         |                                     |
+|       1178       |       Cruzado, Francisco       |                                         |                                     |
 |       1177       |       Bordeira, Gabriel        |                                         |                                     |
 |       1177       |      Eberhardt, Ezequiel       |                                         |                                     |
 |       1177       |       Taborda, Geronimo        |                                         |                                     |
 |       1174       |          Vidal, Belen          |                                         |                                     |
 |       1171       |         Franco, Diego          |                                         |                                     |
 |       1170       |         Ponce, Marcelo         |                                         |                                     |
-|       1167       |        Dabolio, German         |                                         |                                     |
+|       1167       |        Dabolio, German         |                                         | Defensores de Belgrano (Santo Tomé) |
 |       1167       |     Kotlireusky, Benjamin      |           Parana, Entre Rios            |        Tiro Federal (Paraná)        |
 |       1160       |       Schneider, Tahiel        |                                         |                                     |
 |       1159       |         Bregant, Juan          |                                         |                                     |
@@ -479,7 +484,7 @@
 |       1142       |         Leyton, Elias          |                                         |                                     |
 |       1141       |        Toffolini, Hugo         |           Santa Fe, Santa Fe            |     Provincial Club (Santa Fe)      |
 |       1138       |         Alsina, Mateo          |                                         |                                     |
-|       1133       |       Schoenfeld, Tomas        |                                         |                                     |
+|       1133       |       Schoenfeld, Tomas        |                                         |        Tiro Federal (Paraná)        |
 |       1124       |         Llobet, Felipe         |           Santa Fe, Santa Fe            |     Provincial Club (Santa Fe)      |
 |       1124       |       Mangioni, Emiliano       |           Santa Fe, Santa Fe            |     Provincial Club (Santa Fe)      |
 |       1122       |        Fernandez, Belen        |           Santa Fe, Santa Fe            |     Provincial Club (Santa Fe)      |

@@ -93,7 +93,7 @@
 |   primera   |     2410 (=)     |         Botta, Adrian          |               Reconquista               |                ATMAR                |
 |   segunda   |     2008 (=)     |       Botta, Maximiliano       |               Reconquista               |                ATMAR                |
 |   tercera   |     1588 (=)     |        Bracco, Fernando        |                                         |                                     |
-|   cuarta    |     1394 (=)     |         Bracco, Victor         |                                         |                                     |
+|   cuarta    |     1394 (=)     |         Bracco, Victor         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |     1159 (=)     |         Bregant, Juan          |                                         |                                     |
 |   cuarta    |     1334 (=)     |        Bregant, Osvaldo        |           Parana, Entre Rios            |        Tiro Federal (Paraná)        |
 |   segunda   |     1768 (=)     |         Brian, Martin          |          Libertador San Martin          |                 CRL                 |
@@ -126,6 +126,7 @@
 |   cuarta    |    1386 (-66)    |        Colavini, Daniel        |           Santa Fe, Santa Fe            |           Provincial Club           |
 |   tercera   |     1613 (=)     |         Comas, Javier          |                 Parana                  |               Aspatem               |
 |   primera   |     2659 (=)     |        Coquoz, Joaquin         |                  Colon                  |                                     |
+|   cuarta    |     1270 (=)     |        Corazza, Daniel         |                                         |                                     |
 |   segunda   |    1735 (-26)    |        Corbalan, Martin        |           Parana, Entre Rios            |      Independiente Bochas Club      |
 |   primera   |     2129 (=)     |         Cordoba, Jose          |                                         |                                     |
 |   cuarta    |     1240 (=)     |         Corradi, Zulma         |                                         |                                     |
@@ -133,9 +134,10 @@
 |   segunda   |     1770 (=)     |         Cortez, Pablo          |                                         |                                     |
 |   segunda   |     1768 (=)     |        Cossi, Francisco        |                 Parana                  |               Aspatem               |
 |   segunda   |     1731 (=)     |        Costanza, Roque         |                Santa Fe                 |               AteMeLi               |
+|   cuarta    |     1178 (=)     |       Cruzado, Francisco       |                                         |                                     |
 |   tercera   |     1463 (=)     |        Cuello, Nicolas         |                                         |                                     |
 |   primera   |     2157 (=)     |       Da Costa, Federico       |                                         |                                     |
-|   cuarta    |    1127 (-40)    |        Dabolio, German         |                                         |                                     |
+|   cuarta    |    1127 (-40)    |        Dabolio, German         |                                         | Defensores de Belgrano (Santo Tomé) |
 |   segunda   |     1749 (=)     |       Dalinger, Humberto       |                 Parana                  |            Tiro Federal             |
 |   segunda   |     1962 (=)     |      De Maria, Guillermo       |                 Parana                  |               Aspatem               |
 |   cuarta    |     1152 (=)     |        Del Turco, Tadeo        |                                         |                                     |
@@ -230,6 +232,7 @@
 |   segunda   |     1791 (=)     |        Heinzen, Gonzalo        |                                         |                                     |
 |   cuarta    |     1190 (=)     |          Hepp, Gernan          |           Parana, Entre Rios            |        Tiro Federal (Paraná)        |
 |   primera   |    2354 (+5)     |       Heredia, Santiago        |                Santa Fe                 |               AteMeLi               |
+|   cuarta    |     1204 (=)     |        Herrera, Julian         |                                         |                                     |
 |   tercera   |     1522 (=)     |         Ibarra, Sergio         |                Santa Fe                 |                                     |
 |   segunda   |     1981 (=)     |         Jaime, Gerardo         |                 Parana                  |               Aspatem               |
 |   tercera   |     1677 (=)     |        Janko, Cristian         |          Libertador San Martin          |                 CRL                 |
@@ -400,6 +403,7 @@
 |   segunda   |     1797 (=)     |        Rojas, Giuliana         |                                         |                                     |
 |   tercera   |     1624 (=)     |        Rojas, Priscila         |                                         |                                     |
 |   segunda   |     1763 (=)     |         Rolando, Ariel         |                                         |                                     |
+|   cuarta    |     1270 (=)     |       Romagnoli, Javier        |                                         |                                     |
 |   tercera   |     1422 (=)     |          Rosa, Pablo           |                                         |                                     |
 |   tercera   |     1646 (=)     |          Rosales, Ian          |                                         |                                     |
 |   cuarta    |     1115 (=)     |         Rossi, Augusto         |                                         |                                     |
@@ -418,6 +422,7 @@
 |   tercera   |     1522 (=)     |      Samaniego, Francisco      |           Parana, Entre Rios            |        Tiro Federal (Paraná)        |
 |   tercera   |     1496 (=)     |        Sancada, Maximo         |                                         |                                     |
 |   segunda   |     1963 (=)     |        Sanchez, Emanuel        |                 Parana                  |               Aspatem               |
+|   cuarta    |     1285 (=)     |        Sanchez, Isidro         |                                         |                                     |
 |   tercera   |     1628 (=)     |         Sanchez, Lucas         |                                         |                                     |
 |   primera   |     2190 (=)     |        Sartor, Lautaro         |               Avellaneda                |                                     |
 |   primera   |     2176 (=)     |      Sartor, Maximiliano       |               Reconquista               |                ATMAR                |
@@ -429,7 +434,7 @@
 |   cuarta    |     1359 (=)     |        Schiavi, Marcelo        |                                         |                                     |
 |   primera   |     2091 (=)     |         Schiker, Omar          |                 Rosario                 |               Asateme               |
 |   cuarta    |     1160 (=)     |       Schneider, Tahiel        |                                         |                                     |
-|   cuarta    |     1133 (=)     |       Schoenfeld, Tomas        |                                         |                                     |
+|   cuarta    |     1133 (=)     |       Schoenfeld, Tomas        |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |     1361 (=)     |       Scotta, Francisco        |                                         |                                     |
 |   cuarta    |     1303 (=)     |          Seib, Silvia          |                 Parana                  |               Aspatem               |
 |   primera   |     2505 (=)     |       Sharretta, Gaston        |               San Lorenzo               |                                     |

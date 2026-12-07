@@ -8,7 +8,7 @@
 |            |       130 (+65)        |         2         | Samaniego, Francisco | Parana, Entre Rios  |       Tiro Federal (Paraná)        |  65 (T02) + 65 (T01)  |
 |     7      |       125 (+125)       |         1         |  Retamal, Santiago   | Parana, Entre Rios  |       Tiro Federal (Paraná)        |       125 (T02)       |
 |            |        125 (=)         |         1         |   Savino, Leandro    |      Santa Fe       |              AteMeLi               |       125 (T01)       |
-|     9      |        80 (+40)        |         2         |    Bracco, Victor    |                     |                                    |  40 (T02) + 40 (T01)  |
+|     9      |        80 (+40)        |         2         |    Bracco, Victor    |                     |       Tiro Federal (Paraná)        |  40 (T02) + 40 (T01)  |
 |            |        80 (+40)        |         2         |  Taffarel, Claudio   | Parana, Entre Rios  | Independiente Bochas Club (Paraná) |  40 (T02) + 40 (T01)  |
 |     11     |        65 (+65)        |         1         |  Allegrini, Alonso   |                     |                                    |       65 (T02)        |
 |            |        65 (+65)        |         1         |    Gomez, Gabriel    |       Parana        |            Tiro Federal            |       65 (T02)        |

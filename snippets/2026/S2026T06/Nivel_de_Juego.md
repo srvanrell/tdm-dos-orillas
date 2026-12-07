@@ -71,7 +71,7 @@
 |   tercera   |    1408 (-3)     |      Bernhardt, Sebastian      |                                         |                                     |
 |   tercera   |     1403 (=)     |        Yenerich, Fabio         |                                         |                                     |
 |             |                  |                                |                                         |                                     |
-|   cuarta    |     1394 (=)     |         Bracco, Victor         |                                         |                                     |
+|   cuarta    |     1394 (=)     |         Bracco, Victor         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |     1393 (=)     |         Benicio, Oscar         |                 Parana                  |               Aspatem               |
 |   cuarta    |     1392 (=)     |         Grippo, Daniel         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |     1382 (=)     |         Sussman, Juan          |          Santo Tome, Santa Fe           | Defensores de Belgrano (Santo Tomé) |

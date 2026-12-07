@@ -25,7 +25,7 @@
 |            |       125 (+125)       |         1         |     Levin, Raul      |        Parana         |              Aspatem               |                  125 (T04)                   |
 |            |        125 (=)         |         1         |   Velazquez, Irupe   |       Santa Fe        |              AteMeLi               |                  125 (T01)                   |
 |     25     |         75 (=)         |         1         |    Banfi, Franco     |        Parana         |              Aspatem               |                   75 (T02)                   |
-|            |         75 (=)         |         1         |    Bracco, Victor    |                       |                                    |                   75 (T02)                   |
+|            |         75 (=)         |         1         |    Bracco, Victor    |                       |       Tiro Federal (Paraná)        |                   75 (T02)                   |
 |            |         75 (=)         |         1         |    Budino, Mijail    |  Santa Fe, Santa Fe   |          Provincial Club           |                   75 (T03)                   |
 |            |        75 (+75)        |         1         | Faggionatto, Walter  |                       |                                    |                   75 (T04)                   |
 |            |         75 (=)         |         1         |   Ranzani, Esteban   |  San Justo, Santa Fe  |            Tiro Federal            |                   75 (T01)                   |

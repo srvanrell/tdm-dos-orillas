@@ -74,7 +74,7 @@
 |   tercera   |     1408 (=)     |      Bernhardt, Sebastian      |                                         |                                     |
 |   tercera   |     1403 (=)     |        Yenerich, Fabio         |                                         |                                     |
 |             |                  |                                |                                         |                                     |
-|   cuarta    |     1394 (=)     |         Bracco, Victor         |                                         |                                     |
+|   cuarta    |     1394 (=)     |         Bracco, Victor         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |     1393 (=)     |         Benicio, Oscar         |                 Parana                  |               Aspatem               |
 |   cuarta    |     1392 (=)     |         Grippo, Daniel         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |    1380 (-32)    |          Paya, Lazaro          |           Santa Fe, Santa Fe            |     Provincial Club (Santa Fe)      |

@@ -58,7 +58,7 @@
 |   tercera   |    1403 (+13)    |         Liria, Conrado         |          Santo Tome, Santa Fe           | Defensores de Belgrano (Santo Tomé) |
 |   tercera   |    1403 (+44)    |        Yenerich, Fabio         |                                         |                                     |
 |             |                  |                                |                                         |                                     |
-|   cuarta    |    1394 (-2)     |         Bracco, Victor         |                                         |                                     |
+|   cuarta    |    1394 (-2)     |         Bracco, Victor         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |     1393 (=)     |         Benicio, Oscar         |                 Parana                  |               Aspatem               |
 |   cuarta    |     1392 (=)     |         Grippo, Daniel         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |    1390 (-13)    |         Perren, Miguel         |           San Jeronimo Norte            |            Libertad SJN             |

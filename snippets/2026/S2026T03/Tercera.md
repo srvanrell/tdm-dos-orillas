@@ -9,7 +9,7 @@
 |     7      |       195 (+65)        |         3         | Samaniego, Francisco |  Parana, Entre Rios  |        Tiro Federal (Paraná)        |  65 (T03) + 65 (T02) + 65 (T01)  |
 |     8      |       190 (+65)        |         2         |  Retamal, Santiago   |  Parana, Entre Rios  |        Tiro Federal (Paraná)        |       125 (T02) + 65 (T03)       |
 |     9      |       130 (+65)        |         2         | Trevignani, Alfonso  |       Santa Fe       |               AteMeLi               |       65 (T03) + 65 (T01)        |
-|     10     |       120 (+40)        |         3         |    Bracco, Victor    |                      |                                     |  40 (T03) + 40 (T02) + 40 (T01)  |
+|     10     |       120 (+40)        |         3         |    Bracco, Victor    |                      |        Tiro Federal (Paraná)        |  40 (T03) + 40 (T02) + 40 (T01)  |
 |     11     |       105 (+40)        |         2         |  Allegrini, Alonso   |                      |                                     |       65 (T02) + 40 (T03)        |
 |     12     |        95 (+65)        |         2         |   Ranzani, Esteban   | San Justo, Santa Fe  |            Tiro Federal             |       65 (T03) + 30 (T01)        |
 |     13     |        90 (+25)        |         3         |    Diez, Gabriel     |  Parana, Entre Rios  |        Tiro Federal (Paraná)        |  40 (T01) + 25 (T03) + 25 (T02)  |

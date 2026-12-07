@@ -10,7 +10,7 @@
 |            |        65 (+65)        |         1         | Trevignani, Alfonso  |      Santa Fe       |              AteMeLi               |     65 (T01)     |
 |     9      |        40 (+40)        |         1         |  Albrecht, Ignacio   | San Jeronimo Norte  |            Libertad SJN            |     40 (T01)     |
 |            |        40 (+40)        |         1         |    Benicio, Oscar    |       Parana        |              Aspatem               |     40 (T01)     |
-|            |        40 (+40)        |         1         |    Bracco, Victor    |                     |                                    |     40 (T01)     |
+|            |        40 (+40)        |         1         |    Bracco, Victor    |                     |       Tiro Federal (Paraná)        |     40 (T01)     |
 |            |        40 (+40)        |         1         |   Colavini, Daniel   | Santa Fe, Santa Fe  |          Provincial Club           |     40 (T01)     |
 |            |        40 (+40)        |         1         |    Diez, Gabriel     | Parana, Entre Rios  |       Tiro Federal (Paraná)        |     40 (T01)     |
 |            |        40 (+40)        |         1         |    Perren, Miguel    | San Jeronimo Norte  |            Libertad SJN            |     40 (T01)     |

@@ -15,7 +15,7 @@
 |     13     |       175 (+65)        |         4         |    Perren, Miguel    |  San Jeronimo Norte   |            Libertad SJN             |      65 (T05) + 40 (T04) + 40 (T01) + 30 (T03)       |
 |     14     |       170 (+40)        |         5         |    Diez, Gabriel     |  Parana, Entre Rios   |        Tiro Federal (Paraná)        | 40 (T05) + 40 (T04) + 40 (T01) + 25 (T03) + 25 (T02) |
 |     15     |        165 (=)         |         2         |   Barreto, Julian    |  Parana, Entre Rios   |        Tiro Federal (Paraná)        |                 125 (T04) + 40 (T03)                 |
-|     16     |        160 (=)         |         4         |    Bracco, Victor    |                       |                                     |      40 (T04) + 40 (T03) + 40 (T02) + 40 (T01)       |
+|     16     |        160 (=)         |         4         |    Bracco, Victor    |                       |        Tiro Federal (Paraná)        |      40 (T04) + 40 (T03) + 40 (T02) + 40 (T01)       |
 |     17     |       145 (+65)        |         3         |    Liria, Conrado    | Santo Tome, Santa Fe  | Defensores de Belgrano (Santo Tomé) |            65 (T05) + 40 (T04) + 40 (T03)            |
 |            |       145 (+65)        |         3         |  Taffarel, Claudio   |  Parana, Entre Rios   | Independiente Bochas Club (Paraná)  |            65 (T05) + 40 (T02) + 40 (T01)            |
 |     19     |       125 (+25)        |         4         |   Toffolini, Hugo    |  Santa Fe, Santa Fe   |     Provincial Club (Santa Fe)      |      40 (T01) + 30 (T04) + 30 (T03) + 25 (T05)       |

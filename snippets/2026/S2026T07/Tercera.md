@@ -23,7 +23,7 @@
 |     21     |        170 (=)         |         3         |   Albrecht, Ignacio   |  San Jeronimo Norte   |            Libertad SJN             |                 65 (T06) + 65 (T04) + 40 (T01)                  |
 |     22     |       165 (+40)        |         5         |    Toffolini, Hugo    |  Santa Fe, Santa Fe   |     Provincial Club (Santa Fe)      |      40 (T07) + 40 (T01) + 30 (T04) + 30 (T03) + 25 (T05)       |
 |     23     |       160 (+65)        |         3         |   Ranzani, Esteban    |  San Justo, Santa Fe  |            Tiro Federal             |                 65 (T07) + 65 (T03) + 30 (T01)                  |
-|     24     |        160 (=)         |         4         |    Bracco, Victor     |                       |                                     |            40 (T04) + 40 (T03) + 40 (T02) + 40 (T01)            |
+|     24     |        160 (=)         |         4         |    Bracco, Victor     |                       |        Tiro Federal (Paraná)        |            40 (T04) + 40 (T03) + 40 (T02) + 40 (T01)            |
 |     25     |       150 (+40)        |         4         |  Mandracchia, Alexis  |  Santa Fe, Santa Fe   |           Provincial Club           |            40 (T07) + 40 (T06) + 40 (T05) + 30 (T03)            |
 |     26     |        145 (=)         |         3         |   Taffarel, Claudio   |  Parana, Entre Rios   | Independiente Bochas Club (Paraná)  |                 65 (T05) + 40 (T02) + 40 (T01)                  |
 |     27     |        140 (=)         |         4         |   Zelayeta, Carlos    |                       |                                     |            40 (T06) + 40 (T04) + 30 (T03) + 30 (T01)            |

@@ -64,7 +64,7 @@
 |            |         15 (=)         |         1         |        Torres, Benjamin        |                      |                                     |                            15 (T07)                             |
 |     63     |         12 (=)         |         1         |        Bonino, Lisandro        |                      |                                     |                            12 (T07)                             |
 |            |         12 (=)         |         1         |         Correa, Nereo          |                      |                                     |                            12 (T07)                             |
-|            |        12 (+12)        |         1         |        Dabolio, German         |                      |                                     |                            12 (T08)                             |
+|            |        12 (+12)        |         1         |        Dabolio, German         |                      | Defensores de Belgrano (Santo Tomé) |                            12 (T08)                             |
 |            |         12 (=)         |         1         |        Garcia, Natalia         |                      |                                     |                            12 (T01)                             |
 |            |         12 (=)         |         1         |         Morere, Jorge          |                      |                                     |                            12 (T07)                             |
 |            |        12 (+12)        |         1         |         Ortiz, Facundo         |                      |                                     |                            12 (T08)                             |

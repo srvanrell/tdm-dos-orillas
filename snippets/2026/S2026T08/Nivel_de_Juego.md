@@ -76,7 +76,7 @@
 |   tercera   |     1403 (=)     |        Yenerich, Fabio         |                                         |                                     |
 |             |                  |                                |                                         |                                     |
 |   cuarta    |    1397 (+17)    |          Paya, Lazaro          |           Santa Fe, Santa Fe            |     Provincial Club (Santa Fe)      |
-|   cuarta    |     1394 (=)     |         Bracco, Victor         |                                         |                                     |
+|   cuarta    |     1394 (=)     |         Bracco, Victor         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |     1393 (=)     |         Benicio, Oscar         |                 Parana                  |               Aspatem               |
 |   cuarta    |     1392 (=)     |         Grippo, Daniel         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |    1386 (-66)    |        Colavini, Daniel        |           Santa Fe, Santa Fe            |           Provincial Club           |
@@ -126,7 +126,7 @@
 |   cuarta    |     1131 (=)     |       Taborda, Geronimo        |                                         |                                     |
 |   cuarta    |     1130 (=)     |         Alsina, Mateo          |                                         |                                     |
 |   cuarta    |     1129 (=)     |         Baiz, Ernesto          |          Santo Tome, Santa Fe           | Defensores de Belgrano (Santo Tomé) |
-|   cuarta    |    1127 (-40)    |        Dabolio, German         |                                         |                                     |
+|   cuarta    |    1127 (-40)    |        Dabolio, German         |                                         | Defensores de Belgrano (Santo Tomé) |
 |   cuarta    |     1125 (=)     |        Bonino, Gabriel         |                                         |                                     |
 |   cuarta    |     1124 (=)     |       Eberhardt, Martin        |                                         |                                     |
 |   cuarta    |     1115 (=)     |         Rossi, Augusto         |                                         |                                     |

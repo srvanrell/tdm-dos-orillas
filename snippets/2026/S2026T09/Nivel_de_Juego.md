@@ -77,7 +77,7 @@
 |   tercera   |     1403 (=)     |        Yenerich, Fabio         |                                         |                                     |
 |             |                  |                                |                                         |                                     |
 |   cuarta    |     1397 (=)     |          Paya, Lazaro          |           Santa Fe, Santa Fe            |     Provincial Club (Santa Fe)      |
-|   cuarta    |     1394 (=)     |         Bracco, Victor         |                                         |                                     |
+|   cuarta    |     1394 (=)     |         Bracco, Victor         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |     1393 (=)     |         Benicio, Oscar         |                 Parana                  |               Aspatem               |
 |   cuarta    |     1392 (=)     |         Grippo, Daniel         |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |    1388 (+57)    |      Mandracchia, Alexis       |           Santa Fe, Santa Fe            |           Provincial Club           |
@@ -131,14 +131,14 @@
 |   cuarta    |     1131 (=)     |       Taborda, Geronimo        |                                         |                                     |
 |   cuarta    |     1130 (=)     |         Alsina, Mateo          |                                         |                                     |
 |   cuarta    |     1129 (=)     |         Baiz, Ernesto          |          Santo Tome, Santa Fe           | Defensores de Belgrano (Santo Tomé) |
-|   cuarta    |     1127 (=)     |        Dabolio, German         |                                         |                                     |
+|   cuarta    |     1127 (=)     |        Dabolio, German         |                                         | Defensores de Belgrano (Santo Tomé) |
 |   cuarta    |     1125 (=)     |        Bonino, Gabriel         |                                         |                                     |
 |   cuarta    |     1124 (=)     |       Eberhardt, Martin        |                                         |                                     |
 |   cuarta    |    1118 (-42)    |       Schneider, Tahiel        |                                         |                                     |
 |   cuarta    |     1115 (=)     |         Rossi, Augusto         |                                         |                                     |
 |   cuarta    |     1114 (=)     |         Leyton, Elias          |                                         |                                     |
 |   cuarta    |     1113 (=)     |         Franco, Diego          |                                         |                                     |
-|   cuarta    |    1093 (-40)    |       Schoenfeld, Tomas        |                                         |                                     |
+|   cuarta    |    1093 (-40)    |       Schoenfeld, Tomas        |                                         |        Tiro Federal (Paraná)        |
 |   cuarta    |     1090 (=)     |         Llobet, Felipe         |           Santa Fe, Santa Fe            |     Provincial Club (Santa Fe)      |
 |   cuarta    |     1087 (=)     |          Aranda, Luka          |                                         |                                     |
 |   cuarta    |     1075 (=)     |        Garcia, Natalia         |                                         |                                     |
