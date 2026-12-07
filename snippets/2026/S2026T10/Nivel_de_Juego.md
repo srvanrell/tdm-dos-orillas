@@ -30,7 +30,6 @@
 |   segunda   |     1836 (=)     |         Banfi, Franco          |                 Parana                  |               Aspatem               |
 |   segunda   |     1830 (=)     |         Prettis, Juan          |                 Parana                  |               Aspatem               |
 |   segunda   |     1809 (=)     |         Rubio, Julian          |           Santa Fe, Santa Fe            |           Provincial Club           |
-|   segunda   |    1807 (+24)    |       Ferretti, Gustavo        |           Santa Fe, Santa Fe            |           Provincial Club           |
 |   segunda   |     1796 (=)     |         Albano, Javier         |                Santa Fe                 |           Provincial Club           |
 |   segunda   |     1796 (=)     |        Rossini, Edison         |                                         |                                     |
 |   segunda   |    1795 (+30)    |         Diaz, Joaquin          |           Parana, Entre Rios            |        Tiro Federal (Paraná)        |
@@ -38,9 +37,11 @@
 |   segunda   |     1792 (=)     |        Barreto, Julian         |           Parana, Entre Rios            |        Tiro Federal (Paraná)        |
 |   segunda   |     1771 (=)     |          Claria, Ivan          |                 Parana                  |               Aspatem               |
 |   segunda   |     1770 (=)     |         Cortez, Pablo          |                                         |                                     |
+|   segunda   |    1756 (-27)    |       Ferretti, Gustavo        |           Santa Fe, Santa Fe            |           Provincial Club           |
 |   segunda   |     1744 (=)     |       Trevignani, Lucas        |           Santa Fe, Santa Fe            |           Provincial Club           |
 |   segunda   |     1737 (=)     |       Dalinger, Humberto       |                 Parana                  |            Tiro Federal             |
 |   segunda   |     1736 (=)     |        Vigouroux, Jorge        |           San Justo, Santa Fe           |            Tiro Federal             |
+|   segunda   |    1733 (+95)    |         Almada, Pablo          |                 Parana                  |               Aspatem               |
 |   segunda   |     1730 (=)     |        Savino, Leandro         |                Santa Fe                 |               AteMeLi               |
 |   segunda   |     1724 (=)     |         Pissano, Raul          |                                         |                                     |
 |   segunda   |     1719 (=)     |        Perez, Valentino        |           San Justo, Santa Fe           |            Tiro Federal             |
@@ -50,7 +51,6 @@
 |             |                  |                                |                                         |                                     |
 |   tercera   |     1689 (=)     |       Oliveras, Leonardo       |           Santa Fe, Santa Fe            |           Provincial Club           |
 |   tercera   |     1686 (=)     |           Dip, Jorge           |           San Jeronimo Norte            |            Libertad SJN             |
-|   tercera   |    1682 (+44)    |         Almada, Pablo          |                 Parana                  |               Aspatem               |
 |   tercera   |    1682 (-53)    |        Corbalan, Martin        |           Parana, Entre Rios            |      Independiente Bochas Club      |
 |   tercera   |     1659 (=)     |          Pilotti, Paz          |                Santa Fe                 |           Provincial Club           |
 |   tercera   |     1625 (=)     |         Suarez, Milton         |                Santa Fe                 |               AteMeLi               |

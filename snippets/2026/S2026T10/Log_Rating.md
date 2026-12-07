@@ -56,12 +56,12 @@
 |    Diaz, Joaquin (1765)     |  Ferretti, Gustavo (1783)   |     -18      |        18        |        -18        |    final    |   segunda   |    1     |
 |    Diaz, Joaquin (1765)     |  Retamal, Santiago (1740)   |      25      |        16        |        -16        |  semifinal  |   segunda   |    1     |
 |  Ferretti, Gustavo (1783)   |    Almada, Pablo (1638)     |     145      |        6         |        -6         |  semifinal  |   segunda   |   0.5    |
+|    Almada, Pablo (1638)     |  Ferretti, Gustavo (1783)   |     -145     |        45        |        -45        |    zona     |   segunda   |   1.5    |
 |   Corbalan, Martin (1735)   |    Gomez, Gabriel (1428)    |     307      |        3         |        -3         |    zona     |   segunda   |   0.5    |
 |   Corbalan, Martin (1735)   | Ramos Muzio, Gonzalo (1761) |     -26      |        22        |        -22        |    zona     |   segunda   |    1     |
 |    Diaz, Joaquin (1765)     |   Corbalan, Martin (1735)   |      30      |        16        |        -16        |    zona     |   segunda   |    1     |
 |    Diaz, Joaquin (1765)     |    Gomez, Gabriel (1428)    |     337      |        3         |        -3         |    zona     |   segunda   |   0.5    |
 |    Diaz, Joaquin (1765)     | Ramos Muzio, Gonzalo (1761) |      4       |        18        |        -18        |    zona     |   segunda   |    1     |
-|  Ferretti, Gustavo (1783)   |    Almada, Pablo (1638)     |     145      |        6         |        -6         |    zona     |   segunda   |   0.5    |
 |  Ferretti, Gustavo (1783)   |  Retamal, Santiago (1740)   |      43      |        16        |        -16        |    zona     |   segunda   |    1     |
 | Ramos Muzio, Gonzalo (1761) |    Gomez, Gabriel (1428)    |     333      |        3         |        -3         |    zona     |   segunda   |   0.5    |
 |  Retamal, Santiago (1740)   |    Almada, Pablo (1638)     |     102      |        6         |        -6         |    zona     |   segunda   |   0.5    |

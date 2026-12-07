@@ -60,7 +60,7 @@
 |    Diaz, Joaquin     |   Corbalan, Martin   |    3     |    1     |    zona     |   segunda   |
 |    Diaz, Joaquin     |    Gomez, Gabriel    |    3     |    0     |    zona     |   segunda   |
 |    Diaz, Joaquin     | Ramos Muzio, Gonzalo |    3     |    0     |    zona     |   segunda   |
-|  Ferretti, Gustavo   |    Almada, Pablo     |    3     |    2     |    zona     |   segunda   |
+|  Ferretti, Gustavo   |    Almada, Pablo     |    2     |    3     |    zona     |   segunda   |
 |  Ferretti, Gustavo   |  Retamal, Santiago   |    3     |    1     |    zona     |   segunda   |
 | Ramos Muzio, Gonzalo |   Corbalan, Martin   |    1     |    3     |    zona     |   segunda   |
 | Ramos Muzio, Gonzalo |    Gomez, Gabriel    |    3     |    1     |    zona     |   segunda   |

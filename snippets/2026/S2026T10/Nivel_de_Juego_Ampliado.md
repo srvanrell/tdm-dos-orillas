@@ -22,7 +22,7 @@
 |   primera   |     2405 (=)     |        Allendez, Tiago         |          Libertador San Martin          |                 CRL                 |
 |   cuarta    |     1260 (=)     |       Allignani, Tiziano       |                                         |                                     |
 |   tercera   |     1640 (=)     |        Almada, Claudio         |                                         |                                     |
-|   tercera   |    1682 (+44)    |         Almada, Pablo          |                 Parana                  |               Aspatem               |
+|   segunda   |    1733 (+95)    |         Almada, Pablo          |                 Parana                  |               Aspatem               |
 |   segunda   |     1713 (=)     |        Almeira, Melania        |                 Parana                  |               Aspatem               |
 |   cuarta    |     1130 (=)     |         Alsina, Mateo          |                                         |                                     |
 |   cuarta    |     1374 (=)     |        Alsina, Santiago        |                                         |                                     |
@@ -175,7 +175,7 @@
 |   segunda   |     1910 (=)     |    Fernandez, Juan Ignacio     |                                         |                                     |
 |   primera   |     2219 (=)     |     Fernandez, Maximiliano     |                                         |                                     |
 |   tercera   |     1480 (=)     |       Ferrero, Alejandro       |                                         |                                     |
-|   segunda   |    1807 (+24)    |       Ferretti, Gustavo        |           Santa Fe, Santa Fe            |           Provincial Club           |
+|   segunda   |    1756 (-27)    |       Ferretti, Gustavo        |           Santa Fe, Santa Fe            |           Provincial Club           |
 |   primera   |     2382 (=)     |        Ferreyra, Dante         |                                         |                                     |
 |   tercera   |     1584 (=)     |       Ferreyra, Enrique        |                Santa Fe                 |                                     |
 |   primera   |     2210 (=)     |       Ferreyra, Patricio       |                Santa Fe                 |               AteMeLi               |
